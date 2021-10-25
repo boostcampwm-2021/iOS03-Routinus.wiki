@@ -15,4 +15,4 @@
 
 ### 회의록
 
-- [주제 정하기]()
+- [주제 정하기](https://github.com/boostcampwm-2021/iOS03/wiki/%EC%A3%BC%EC%A0%9C-%EC%A0%95%ED%95%98%EA%B8%B0)
