@@ -16,3 +16,4 @@
 ### 회의록
 
 - [주제 정하기](https://github.com/boostcampwm-2021/iOS03/wiki/%EC%A3%BC%EC%A0%9C-%EC%A0%95%ED%95%98%EA%B8%B0)
+- [브레인스토밍](https://github.com/boostcampwm-2021/iOS03/wiki/%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D)
