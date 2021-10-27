@@ -12,6 +12,7 @@
 ### 스크럼
 
 - [10.26(화)](https://github.com/boostcampwm-2021/iOS03/wiki/10.26(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [10.27(수)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ### 회의록
 
