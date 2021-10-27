@@ -1,1 +1,1 @@
-[Home](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki)
+[🌱 Routinus](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki)
