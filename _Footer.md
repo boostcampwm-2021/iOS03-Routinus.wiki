@@ -1,0 +1,3 @@
+| <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S006_김민서 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S016_박상우 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S022_백지현 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S032_유석환 |
+|:-:|:-:|:-:|:-:|
+| [@mignso](https://github.com/minsgo) | [@motosw3600](https://github.com/motosw3600)   | [@bhyun](https://github.com/bhyun)       | [@youseokhwan](https://github.com/youseokhwan)   |
