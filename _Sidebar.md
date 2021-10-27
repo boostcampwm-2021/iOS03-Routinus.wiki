@@ -8,11 +8,78 @@
 ### 🧐 스프린트
 
 - 1주차 스프린트 계획 회의
+- 2주차 스프린트 계획 회의
+- 3주차 스프린트 계획 회의
+- 4주차 스프린트 계획 회의
+- 5주차 스프린트 계획 회의
+- 6주차 스프린트 계획 회의
 
 ### 💬 스크럼
 
-- [10.26(화)](https://github.com/boostcampwm-2021/iOS03/wiki/10.26(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [10.27(수)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+<details>
+<summary>1주차</summary>
+
++ [10.26(화)](https://github.com/boostcampwm-2021/iOS03/wiki/10.26(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
++ [10.27(수)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
++ 10.28(목)
++ 10.29(금)
+
+</details>
+
+<details>
+<summary>2주차<br></summary>
+
++ 11.1(월)
++ 11.2(화)
++ 11.3(수)
++ 11.4(목)
++ 11.5(금)
+
+</details>
+
+<details>
+<summary>3주차<br></summary>
+
++ 11.8(월)
++ 11.9(화)
++ 11.10(수)
++ 11.11(목)
++ 11.12(금)
+
+</details>
+
+<details>
+<summary>4주차<br></summary>
+
++ 11.15(월)
++ 11.16(화)
++ 11.17(수)
++ 11.18(목)
++ 11.19(금)
+
+</details>
+
+<details>
+<summary>5주차<br></summary>
+
++ 11.22(월)
++ 11.23(화)
++ 11.24(수)
++ 11.25(목)
++ 11.26(금)
+
+</details>
+
+<details>
+<summary>6주차<br></summary>
+
++ 11.29(월)
++ 11.30(화)
++ 12.1(수)
++ 12.2(목)
++ 12.3(금)
+
+</details>
 
 ### :pencil2: 문서
 
