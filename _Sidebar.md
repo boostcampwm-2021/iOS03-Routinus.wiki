@@ -14,8 +14,10 @@
 - [10.26(화)](https://github.com/boostcampwm-2021/iOS03/wiki/10.26(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [10.27(수)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-### 회의록
+### 문서
 
 - [주제 정하기](https://github.com/boostcampwm-2021/iOS03/wiki/%EC%A3%BC%EC%A0%9C-%EC%A0%95%ED%95%98%EA%B8%B0)
 - [브레인스토밍](https://github.com/boostcampwm-2021/iOS03/wiki/%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D)
 - [와이어프레임](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84)
+- [기능 정의서](https://docs.google.com/spreadsheets/d/12K0CLknaP2dgTz2_kEFB44i_mvwyhMCvolvvp6WPTwc/edit?usp=sharing)
+- [Figma](https://www.figma.com/file/9mVcbChdKmp8foQxpUMesZ/Routinus?node-id=0%3A1)
