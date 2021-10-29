@@ -7,6 +7,7 @@
 
 ### ✨ 기획서
 
+- [요구사항 명세서](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [Backlog](https://docs.google.com/spreadsheets/d/12K0CLknaP2dgTz2_kEFB44i_mvwyhMCvolvvp6WPTwc/edit?usp=sharing)
 - [Figma](https://www.figma.com/file/9mVcbChdKmp8foQxpUMesZ/Routinus?node-id=0%3A1)
 
