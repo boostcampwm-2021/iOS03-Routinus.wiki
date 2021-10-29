@@ -17,7 +17,7 @@
 
 |주차|월|화|수|목|금|회고|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|1주차||[10.26](https://github.com/boostcampwm-2021/iOS03/wiki/10.26(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[10.27](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[10.28](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.28(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)| [10.29](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.29(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+|1주차||[10.26](https://github.com/boostcampwm-2021/iOS03/wiki/10.26(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[10.27](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.27(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[10.28](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.28(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)| [10.29](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.29(%EA%B8%88)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[회고](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)|
 
 ### :pencil2: 회의록
 
