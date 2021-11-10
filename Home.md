@@ -34,3 +34,7 @@
 - [브레인스토밍](https://github.com/boostcampwm-2021/iOS03/wiki/%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D)
 - [와이어프레임](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84)
 - [데이터 모델링 초안](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81-%EC%B4%88%EC%95%88)
+
+### 🎯 학습 & Trouble Shooting
+
+- 
