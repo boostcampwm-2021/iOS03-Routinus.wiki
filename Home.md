@@ -25,8 +25,8 @@
 |주차|월|화|수|목|금|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |1주차|||[10.27](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.27(%EC%88%98)-%EB%A9%98%ED%86%A0%EB%A7%81)|
-|2주차|
-|3주차|
+|2주차||[11.2](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.2(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)|||[11.5](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.5(%EA%B8%88)-%EB%A9%98%ED%86%A0%EB%A7%81)|
+|3주차||[11.9](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.9(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)|
 
 ### :pencil2: 회의록
 
