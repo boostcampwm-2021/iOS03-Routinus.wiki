@@ -20,6 +20,12 @@
 |2주차|[스프린트 계획 회의](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)|[11.2](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.2(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[11.3](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.3(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[11.4](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.4(%EB%AA%A9)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)||[피어세션](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)|[회고](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)|
 |3주차|[스프린트 계획 회의](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)|[11.9](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.9(%ED%99%94)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[11.10](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.10(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|
 
+### 👨‍🏫 멘토링
+
+|주차|월|화|수|목|금|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|1주차|
+
 ### :pencil2: 회의록
 
 - [주제 정하기](https://github.com/boostcampwm-2021/iOS03/wiki/%EC%A3%BC%EC%A0%9C-%EC%A0%95%ED%95%98%EA%B8%B0)
