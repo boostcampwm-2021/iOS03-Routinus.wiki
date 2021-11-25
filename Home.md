@@ -32,6 +32,8 @@
   * [11.9(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.9(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)
 * 4주차
   * [11.16(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.16(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)
+* 5주차
+  * [11.24(수)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.24(%EC%88%98)-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 ### :pencil2: 회의록
 
