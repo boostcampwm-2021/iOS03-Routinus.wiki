@@ -12,7 +12,7 @@
 - [요구사항 명세서](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [ERD](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/ERD)
 
-### 🧐 스프린트 & 스크럼
+### 🧐 스프린트 & 스크럼 & 회고
 
 |주차|스프린트 계획 회의|화|수|목|금|회고|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
