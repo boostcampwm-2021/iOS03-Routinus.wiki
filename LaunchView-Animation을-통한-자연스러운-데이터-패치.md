@@ -1,4 +1,4 @@
-### 현상 ([PullRequest 링크](https://github.com/boostcampwm-2021/iOS03-Routinus/pull/274))
+### 이슈 ([PullRequest 링크](https://github.com/boostcampwm-2021/iOS03-Routinus/pull/274))
 
 처음 앱을 설치하고 데이터를 패치해올때 제일 처음 띄워지는 홈화면에서 데이터가 깜빡거리면서 부자연스럽게 업데이트되는 현상 발생
 
