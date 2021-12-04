@@ -52,3 +52,4 @@
 - [LaunchView Animation을 통한 자연스러운 데이터 패치](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/LaunchView-Animation%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9E%90%EC%97%B0%EC%8A%A4%EB%9F%AC%EC%9A%B4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8C%A8%EC%B9%98)
 - [Large Title glitch 잔상 이슈](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/Large-Title-glitch-%EC%9E%94%EC%83%81-%EC%9D%B4%EC%8A%88)
 - [이미지 다루기 3종 세트(캐싱, 다운사이징, 썸네일 분리)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%8B%A4%EB%A3%A8%EA%B8%B0-3%EC%A2%85-%EC%84%B8%ED%8A%B8(%EC%BA%90%EC%8B%B1,-%EB%8B%A4%EC%9A%B4%EC%82%AC%EC%9D%B4%EC%A7%95,-%EC%8D%B8%EB%84%A4%EC%9D%BC-%EB%B6%84%EB%A6%AC))
+- [이미지에 워터마크 추가하기](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/이미지에-워터마크-추가하기)
