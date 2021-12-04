@@ -1,4 +1,4 @@
-### 현상 [(PullRequest Link)](https://github.com/boostcampwm-2021/iOS03-Routinus/pull/190)
+### 현상 [(PullRequest 링크)](https://github.com/boostcampwm-2021/iOS03-Routinus/pull/190)
     
     Challenge화면에서 Largetitle을 사용하고 검색화면에서는 LargeTitle을 사용안하는 상태일때 검색화면으로 Navigation push를 하면 LargeTitle 잔상이 남는 버그
     
