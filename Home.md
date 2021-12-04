@@ -48,5 +48,7 @@
 
 ### 🎯 학습 & Trouble Shooting
 
+- [데이터 동기화 이슈](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%8F%99%EA%B8%B0%ED%99%94-%EC%9D%B4%EC%8A%88)
 - [LaunchView Animation을 통한 자연스러운 데이터 패치](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/LaunchView-Animation%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9E%90%EC%97%B0%EC%8A%A4%EB%9F%AC%EC%9A%B4-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8C%A8%EC%B9%98)
 - [Large Title glitch 잔상 이슈](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/Large-Title-glitch-%EC%9E%94%EC%83%81-%EC%9D%B4%EC%8A%88)
+
