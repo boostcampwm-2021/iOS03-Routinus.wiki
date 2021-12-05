@@ -25,19 +25,9 @@
 
 ### 👨‍🏫 멘토링
 
-* 1주차
-  * [10.27(수)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.27(%EC%88%98)-%EB%A9%98%ED%86%A0%EB%A7%81)
-* 2주차
-  * [11.2(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.2(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)
-  * [11.5(금)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.5(%EA%B8%88)-%EB%A9%98%ED%86%A0%EB%A7%81)
-* 3주차
-  * [11.9(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.9(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)
-* 4주차
-  * [11.16(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.16(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)
-* 5주차
-  * [11.24(수)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.24(%EC%88%98)-%EB%A9%98%ED%86%A0%EB%A7%81)
-* 6주차
-  * [11.30(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.30(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)
+|1주차|2주차|3주차|4주차|5주차|6주차|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|[10.27(수)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/10.27(%EC%88%98)-%EB%A9%98%ED%86%A0%EB%A7%81)|[11.2(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.2(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)<br>[11.5(금)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.5(%EA%B8%88)-%EB%A9%98%ED%86%A0%EB%A7%81)|[11.9(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.9(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)|[11.16(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.16(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)|[11.24(수)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.24(%EC%88%98)-%EB%A9%98%ED%86%A0%EB%A7%81)|[11.30(화)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/11.30(%ED%99%94)-%EB%A9%98%ED%86%A0%EB%A7%81)<br>[12.2(목)](https://github.com/boostcampwm-2021/iOS03-Routinus/wiki/12.2(%EB%AA%A9)-%EB%A9%98%ED%86%A0%EB%A7%81)|
 
 ### :pencil2: 회의록
 
