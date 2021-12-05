@@ -10,7 +10,7 @@
        .getDocuments { (result, error) in
            guard let result = result, error == nil else { return }
            guard let document = result.documents.first else { return }
-    			 // #2
+           // #2
            db.collection("challenge").document(document.documentID).setData([
                "auth_example_image_url": challenge.authExampleImageURL,
                "auth_method": challenge.authMethod,
@@ -64,7 +64,7 @@
 
    ![스크린샷 2021-12-04 오후 6 55 28](https://user-images.githubusercontent.com/83990431/144705314-edef9915-2964-4b84-902b-808cfdc0de12.png)
 
-   따라서, Challenge DTO에 name 프로퍼티를 추가하였습니다.     
+   따라서, Challenge DTO에 documentID 프로퍼티를 추가하였습니다.     
 
     ```swift
     var documentID: String? {
